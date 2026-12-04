@@ -1,0 +1,152 @@
+[
+  {
+    "line": "Blue Line",
+    "day": "Mon",
+    "minutes_late": 4,
+    "reason": "signal problem"
+  },
+  {
+    "line": "Blue Line",
+    "day": "Tue",
+    "minutes_late": 2,
+    "reason": "crowding"
+  },
+  {
+    "line": "Blue Line",
+    "day": "Wed",
+    "minutes_late": 11,
+    "reason": "disabled train"
+  },
+  {
+    "line": "Blue Line",
+    "day": "Thu",
+    "minutes_late": 3,
+    "reason": "crowding"
+  },
+  {
+    "line": "Blue Line",
+    "day": "Fri",
+    "minutes_late": 9,
+    "reason": "weather"
+  },
+  {
+    "line": "Orange Line",
+    "day": "Mon",
+    "minutes_late": 6,
+    "reason": "signal problem"
+  },
+  {
+    "line": "Orange Line",
+    "day": "Tue",
+    "minutes_late": 1,
+    "reason": "none"
+  },
+  {
+    "line": "Orange Line",
+    "day": "Wed",
+    "minutes_late": 5,
+    "reason": "crowding"
+  },
+  {
+    "line": "Orange Line",
+    "day": "Thu",
+    "minutes_late": 14,
+    "reason": "track work"
+  },
+  {
+    "line": "Orange Line",
+    "day": "Fri",
+    "minutes_late": 7,
+    "reason": "weather"
+  },
+  {
+    "line": "Regional Rail: Fox Chase",
+    "day": "Mon",
+    "minutes_late": 12,
+    "reason": "late equipment"
+  },
+  {
+    "line": "Regional Rail: Fox Chase",
+    "day": "Tue",
+    "minutes_late": 5,
+    "reason": "crowding"
+  },
+  {
+    "line": "Regional Rail: Fox Chase",
+    "day": "Wed",
+    "minutes_late": 18,
+    "reason": "signal problem"
+  },
+  {
+    "line": "Regional Rail: Fox Chase",
+    "day": "Thu",
+    "minutes_late": 8,
+    "reason": "late equipment"
+  },
+  {
+    "line": "Regional Rail: Fox Chase",
+    "day": "Fri",
+    "minutes_late": 25,
+    "reason": "weather"
+  },
+  {
+    "line": "Route 15 Trolley",
+    "day": "Mon",
+    "minutes_late": 7,
+    "reason": "traffic"
+  },
+  {
+    "line": "Route 15 Trolley",
+    "day": "Tue",
+    "minutes_late": 10,
+    "reason": "traffic"
+  },
+  {
+    "line": "Route 15 Trolley",
+    "day": "Wed",
+    "minutes_late": 3,
+    "reason": "none"
+  },
+  {
+    "line": "Route 15 Trolley",
+    "day": "Thu",
+    "minutes_late": 16,
+    "reason": "disabled vehicle"
+  },
+  {
+    "line": "Route 15 Trolley",
+    "day": "Fri",
+    "minutes_late": 12,
+    "reason": "weather"
+  },
+  {
+    "line": "Bus Route 21",
+    "day": "Mon",
+    "minutes_late": 9,
+    "reason": "traffic"
+  },
+  {
+    "line": "Bus Route 21",
+    "day": "Tue",
+    "minutes_late": 6,
+    "reason": "traffic"
+  },
+  {
+    "line": "Bus Route 21",
+    "day": "Wed",
+    "minutes_late": 13,
+    "reason": "construction detour"
+  },
+  {
+    "line": "Bus Route 21",
+    "day": "Thu",
+    "minutes_late": 4,
+    "reason": "none"
+  },
+  {
+    "line": "Bus Route 21",
+    "day": "Fri",
+    "minutes_late": 20,
+    "reason": "weather"
+  }
+]

@@ -1,0 +1,9 @@
+[project]
+name = "mcp-workshop"
+version = "0.1.0"
+description = "Starter template for the MCP workshop: give Claude a superpower."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0,<2",
+]

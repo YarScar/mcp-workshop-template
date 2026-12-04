@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "meeting_id": 1,
+    "text": "ok so goal = 150 ppl, free entry. Ava wants a theme. 'Fall Community Night' sticks for now"
+  },
+  {
+    "id": 2,
+    "meeting_id": 1,
+    "text": "Marcus: need a date by Friday or venue books up. Decided: Nov 14."
+  },
+  {
+    "id": 3,
+    "meeting_id": 2,
+    "text": "budget total is $4,000. catering eats like half. Tamika says we shouldn't spend on fancy signs"
+  },
+  {
+    "id": 4,
+    "meeting_id": 2,
+    "text": "DECISION: cap catering at $1,800. Sam to find cheaper options"
+  },
+  {
+    "id": 5,
+    "meeting_id": 3,
+    "text": "venue has 2 outlets near the stage?? need power strips. also the back door sticks"
+  },
+  {
+    "id": 6,
+    "meeting_id": 3,
+    "text": "Diego liked the courtyard but only if the weather holds. big IF"
+  },
+  {
+    "id": 7,
+    "meeting_id": 4,
+    "text": "need 12 volunteers min. Priya will post in the neighborhood group. Jules makes the sign-up sheet"
+  },
+  {
+    "id": 8,
+    "meeting_id": 4,
+    "text": "volunteers get free food + a tshirt. shirts are in the budget, probably"
+  },
+  {
+    "id": 9,
+    "meeting_id": 5,
+    "text": "pizza vs sandwiches. everybody voted pizza. Tamika has a guy. vegetarian + gluten-free options required"
+  },
+  {
+    "id": 10,
+    "meeting_id": 5,
+    "text": "DECISION: pizza + a big salad bar. no dessert, too pricey"
+  },
+  {
+    "id": 11,
+    "meeting_id": 6,
+    "text": "Noor can build the sign-up page in an afternoon. needs a name field, email, dietary needs"
+  },
+  {
+    "id": 12,
+    "meeting_id": 6,
+    "text": "do NOT collect phone numbers. privacy. Jules agrees"
+  },
+  {
+    "id": 13,
+    "meeting_id": 7,
+    "text": "we are $300 over on catering quote. Ava says cut one pizza flavor. Sam found a coupon??"
+  },
+  {
+    "id": 14,
+    "meeting_id": 7,
+    "text": "DECISION: keep catering at $1,800 by cutting the extra salad. final answer"
+  },
+  {
+    "id": 15,
+    "meeting_id": 8,
+    "text": "three speakers. one is a maybe. Priya will follow up by Tuesday"
+  },
+  {
+    "id": 16,
+    "meeting_id": 8,
+    "text": "speakers get 10 minutes each, no slides over 5. Marcus is timekeeper"
+  },
+  {
+    "id": 17,
+    "meeting_id": 9,
+    "text": "ramp at the side entrance is steep. Diego measured it. we need a volunteer stationed there"
+  },
+  {
+    "id": 18,
+    "meeting_id": 9,
+    "text": "add large-print schedules. also quiet corner for people who need a break"
+  },
+  {
+    "id": 19,
+    "meeting_id": 10,
+    "text": "flyers + one post a week. Noor makes a 15 sec video. Sam handles the neighborhood newsletter"
+  },
+  {
+    "id": 20,
+    "meeting_id": 10,
+    "text": "budget for marketing: $200 total. printing flyers at the library is cheaper"
+  },
+  {
+    "id": 21,
+    "meeting_id": 11,
+    "text": "asked 6 local shops for sponsors. 2 said maybe. Tamika will bring a one-pager"
+  },
+  {
+    "id": 22,
+    "meeting_id": 11,
+    "text": "if we land one sponsor we can add dessert back. otherwise no"
+  },
+  {
+    "id": 23,
+    "meeting_id": 12,
+    "text": "run of show: doors 5pm, welcome 5:30, speakers 6, food 6:45, wrap 8. Priya will print copies"
+  },
+  {
+    "id": 24,
+    "meeting_id": 12,
+    "text": "Jules: add a buffer between speakers. things always run late"
+  },
+  {
+    "id": 25,
+    "meeting_id": 13,
+    "text": "mic check at 3pm on the day. bring extension cords. Noor has the adapter"
+  },
+  {
+    "id": 26,
+    "meeting_id": 14,
+    "text": "volunteer training: where to stand, how to greet, who to call. keep it under 20 min"
+  },
+  {
+    "id": 27,
+    "meeting_id": 15,
+    "text": "final budget: $3,940 of $4,000. super tight. no surprises allowed"
+  },
+  {
+    "id": 28,
+    "meeting_id": 15,
+    "text": "DECISION: one sponsor came through ($250). dessert is back, cookies only"
+  },
+  {
+    "id": 29,
+    "meeting_id": 16,
+    "text": "rain plan: move inside to the gym. gym holds 120 so we cap sign-ups at 120"
+  },
+  {
+    "id": 30,
+    "meeting_id": 16,
+    "text": "DECISION: if forecast is over 60% rain by Thursday, we move indoors"
+  },
+  {
+    "id": 31,
+    "meeting_id": 17,
+    "text": "load-in at 1pm. Diego has the truck. Ava brings the cash box for tips jar? maybe skip"
+  },
+  {
+    "id": 32,
+    "meeting_id": 18,
+    "text": "signs: 4 big ones, 1 welcome banner. Sam ordered shirts in 5 sizes"
+  },
+  {
+    "id": 33,
+    "meeting_id": 19,
+    "text": "rehearsal went ok. mic cut out once. swap the batteries. Marcus ran 12 min on his speech!!"
+  },
+  {
+    "id": 34,
+    "meeting_id": 20,
+    "text": "went well: food was great, volunteers were awesome, ramp volunteer was a hero"
+  },
+  {
+    "id": 35,
+    "meeting_id": 20,
+    "text": "to improve: more signs, start on time, a real sound check, order extra cookies"
+  }
+]

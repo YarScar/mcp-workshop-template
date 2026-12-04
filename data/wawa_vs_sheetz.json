@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Hoagies",
+    "wawa_score": 9,
+    "sheetz_score": 7,
+    "comment": "Wawa wins on classic Philly feel."
+  },
+  {
+    "category": "Coffee",
+    "wawa_score": 7,
+    "sheetz_score": 8,
+    "comment": "Sheetz has more flavors, Wawa has loyalty."
+  },
+  {
+    "category": "Mac and cheese",
+    "wawa_score": 6,
+    "sheetz_score": 9,
+    "comment": "Sheetz leans into comfort food."
+  },
+  {
+    "category": "Touchscreen ordering",
+    "wawa_score": 6,
+    "sheetz_score": 9,
+    "comment": "Sheetz did touchscreens first and it shows."
+  },
+  {
+    "category": "Gas prices",
+    "wawa_score": 7,
+    "sheetz_score": 7,
+    "comment": "Depends on the day. Honestly a tie."
+  },
+  {
+    "category": "Soft pretzels",
+    "wawa_score": 6,
+    "sheetz_score": 8,
+    "comment": "Sheetz has the edge, but Philly pretzels are their own thing."
+  },
+  {
+    "category": "Bathroom cleanliness",
+    "wawa_score": 8,
+    "sheetz_score": 7,
+    "comment": "Wawa slightly ahead, by reputation."
+  },
+  {
+    "category": "Late night snacks",
+    "wawa_score": 8,
+    "sheetz_score": 8,
+    "comment": "Both deliver at 2am. A tie."
+  },
+  {
+    "category": "Local loyalty",
+    "wawa_score": 10,
+    "sheetz_score": 5,
+    "comment": "In Philly, this one is not close."
+  },
+  {
+    "category": "Milkshakes",
+    "wawa_score": 5,
+    "sheetz_score": 9,
+    "comment": "Sheetz wins this one."
+  }
+]
