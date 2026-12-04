@@ -26,6 +26,7 @@ No laptop or can't install anything? Pair up with a neighbor, or open this repo 
 3. **Meet your server.** Open `server.py`. It has one tool, `say_hello`.
 4. **Test it.** `uv run mcp dev server.py`, open the link it prints, click Connect, then Tools, List Tools, and run `say_hello`.
 5. **Connect to Claude.** `uv run mcp install server.py --with "mcp[cli]<2"`, fully quit and reopen Claude, start a new chat, and ask: "Use the say_hello tool to greet me."
+   (Why the `--with` part? This template uses the MCP Python SDK version 1. Without it, Claude starts your server with the newest SDK, version 2, which renamed `FastMCP`, and your server would fail to load.)
 6. **Give it data.** Add the data tools from the slides (or `git checkout step-6`). Ask Claude what datasets it has.
 7. **Choose 2 datasets.** Decide which two you want your superpower to use, and why.
 8. **Build your superpower.** Write your own tool. See `step-8` for an example (`find_in_notes`).
@@ -53,8 +54,6 @@ git checkout step-6
 ```
 
 Branches `step-1` to `step-5` match the starting template, `step-6` and `step-7` add the data tools, and `step-8` adds an example custom tool. Use `git checkout main` to get back to the starting point. Heads up: switching branches replaces your local changes to `server.py`, so commit or copy your work first.
-
-Why the `--with` part? This template uses the MCP Python SDK version 1. Without it, Claude would start your server with the newest SDK (version 2), which renamed `FastMCP`, and your server would fail to load.
 
 ## If `mcp install` doesn't work
 
