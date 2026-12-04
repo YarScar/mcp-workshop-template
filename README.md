@@ -19,8 +19,8 @@ No laptop or can't install anything? Pair up with a neighbor, or open this repo 
 1. **Get ready.** Install the tools above.
 2. **Get the template.**
    ```
-   git clone <this-repo-url>
-   cd <this-repo-folder>
+   git clone https://github.com/YarScar/mcp-workshop-template.git
+   cd mcp-workshop-template
    uv sync
    ```
 3. **Meet your server.** Open `server.py`. It has one tool, `say_hello`.
@@ -72,7 +72,15 @@ In Claude, open Settings, then Developer, then Edit Config, and add this (use yo
 
 Save, fully quit Claude, and reopen it.
 
-## Stuck?
+## Stuck? Ask Claude
+
+This repo is built so Claude can help you. Open a new Claude chat, paste the prompt below, then tell Claude which step you're on and what you see.
+
+```
+I'm at an MCP workshop building my first MCP server in Python with the MCP SDK version 1 (FastMCP) and uv. My repo is https://github.com/YarScar/mcp-workshop-template and the steps are in its README. I'm a beginner. Please walk me through one small step at a time, ask me what I see on my screen, and explain any error in plain English. I'm on [Windows / Mac] and I'm on step [number].
+```
+
+## Stuck? Quick fixes
 
 | Problem | Try this |
 | --- | --- |
