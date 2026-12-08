@@ -338,7 +338,7 @@ The `-f` replaces any changes you made to `server.py`. To get back to the start,
 | Edit Config file looks different | Add your server inside the existing `mcpServers` section. Don't delete other entries. |
 | Windows says scripts are blocked | Use the `powershell -ExecutionPolicy ByPass ...` line exactly as written for the uv install. |
 
-Still stuck? Raise your hand, put up your sticky note, or jump to a [checkpoint](#checkpoint-branches).
+Still stuck? Raise your hand, or jump to a [checkpoint](#checkpoint-branches).
 
 ## Get help from Claude
 
